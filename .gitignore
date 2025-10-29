@@ -5,6 +5,12 @@ fine_tuned_models/
 *.pth
 *.pt
 
+# Ignore datasets
+WikiSQL/
+Income Dataset/
+*.csv
+*.json
+
 # Ignore Python cache
 __pycache__/
 *.pyc
