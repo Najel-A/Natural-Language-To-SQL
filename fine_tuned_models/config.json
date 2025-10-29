@@ -1,9 +1,0 @@
-{
-  "base_model": "google/flan-t5-large",
-  "fine_tuning_info": {
-    "dataset": "WikiSQL",
-    "max_examples": 200,
-    "strategy": "basic_fine_tuning",
-    "type": "manual_training_loop"
-  }
-}

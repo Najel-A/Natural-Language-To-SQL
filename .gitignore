@@ -1,0 +1,30 @@
+# Ignore large model files
+fine_tuned_models/
+*.safetensors
+*.bin
+*.pth
+*.pt
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Ignore logs
+logs/
+*.log
+
+# Ignore outputs
+outputs/
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
